@@ -1,0 +1,208 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 0;
+  border: solid thin rgb(0, 9, 250);
+  border-radius: 3%;
+}
+
+/*************** Tekst *********************/
+p {
+  margin-block: 2rem;
+  font-size: 2.6rem;
+  font-weight: 300;
+  font-style: normal;
+  text-wrap: wrap;
+}
+/*************** Overtekst *********************/
+h1 {
+  margin-block: 1.9rem;
+  font-size: 150px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #f5f2f2;
+  text-shadow: 16px 9px 60px rgb(0, 9, 250);
+}
+h2 {
+  margin-block: 1.9rem;
+  font-size: 55px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #f5f2f2;
+  text-shadow: 16px 9px 60px rgb(0, 9, 250);
+  padding: 0;
+}
+
+h3 {
+  margin-block: 1.5rem;
+  font-size: 35px;
+  color: #f5f2f2;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  text-shadow: 16px 9px 60px rgb(0, 9, 250);
+}
+/*************** Font til tekst *********************/
+@font-face {
+  font-family: "federoregular";
+  src: url("fonts/federo-regular-webfont.woff2") format("woff2"),
+    url("fonts/federo-regular-webfont.woff") format("woff");
+}
+/*************** Font til tekst *********************/
+p {
+  font-family: "federoregular";
+  color: #f5f2f2;
+  font-weight: normal;
+  font-size: 20px;
+  padding: 0;
+}
+/****************           ***************/
+li {
+  font-family: "federoregular";
+  color: #f5f2f2;
+  font-weight: normal;
+  font-size: 20px;
+  padding: 4px;
+}
+
+a {
+  font-family: "federoregular";
+  color: #f5f2f2;
+  font-weight: normal;
+  font-size: 30px;
+  padding: 2%;
+  border: solid thin rgb(0, 9, 250);
+  color: white;
+  text-decoration: solid;
+  background-color: #5746a6;
+  border-radius: 3%;
+}
+/*************** font til options *********************/
+nav {
+  font-family: "federoregular";
+  color: #f5f2f2;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 2.5rem;
+}
+ul.liste {
+  color: rgb(32, 153, 78);
+}
+/*************** font til DL *********************/
+dl {
+  font-family: "federoregular";
+  font-weight: bolder;
+  font-style: normal;
+  font-size: 20px;
+  color: rgb(239, 238, 241);
+  text-align: left;
+  text-shadow: 6px 9px 60px rgb(0, 9, 250);
+  border: solid rgb(48, 30, 210);
+  margin-bottom: 10%;
+}
+/*************** andet *********************/
+dl {
+  padding: 30px;
+}
+main {
+  padding: 20px;
+}
+header {
+  text-align: left;
+}
+body {
+  background-color: #e8943b;
+}
+
+body.komponenterside {
+  color: rgb(252, 255, 254);
+}
+body.forside {
+  color: rgb(252, 255, 254);
+}
+
+body.operativsystemer {
+  color: rgb(252, 255, 254);
+}
+body.galleri {
+  color: rgb(252, 255, 254);
+}
+body.min_computer {
+  color: rgb(252, 255, 254);
+}
+
+p.c {
+  text-align-last: justify;
+}
+
+.macbookair {
+  border: none;
+}
+
+/******************* Footer****************/
+footer {
+  font-size: 30px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-weight: 200;
+  text-shadow: 16px 9px 60px rgb(0, 9, 250);
+  color: #f5f2f2;
+  padding: 0;
+}
+/********************* Menu **********************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #eba355b1;
+  box-shadow: 0 10px 10px #c7843bb1;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 0px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 3px;
+  color: #f5f2f2;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ec7e00;
+}
+
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
